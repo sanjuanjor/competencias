@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-23",
+  "fecha": "2026-11-30",
   "normas": {
     "BOE-A-1978-31229": {
       "id_boe": "BOE-A-1978-31229",
@@ -53,7 +53,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-23",
+      "ultima_actualizacion": "2026-11-30",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-20824"
     },
     "BOE-A-1985-12666": {
@@ -64,7 +64,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-17",
+      "ultima_actualizacion": "2026-11-27",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
     },
     "BOE-A-1985-5392": {
@@ -207,7 +207,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-23",
+      "ultima_actualizacion": "2026-11-30",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087"
     },
     "BOE-A-2006-21990": {
@@ -229,7 +229,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-23",
+      "ultima_actualizacion": "2026-11-27",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899"
     },
     "BOE-A-2007-20555": {
@@ -240,7 +240,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-16",
+      "ultima_actualizacion": "2026-11-26",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555"
     },
     "BOE-A-2007-4233": {
@@ -273,7 +273,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-23",
+      "ultima_actualizacion": "2026-11-30",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-13645"
     },
     "BOE-A-2015-10439": {
@@ -295,7 +295,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-11",
+      "ultima_actualizacion": "2026-11-30",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10440"
     },
     "BOE-A-2015-10565": {
@@ -317,7 +317,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-23",
+      "ultima_actualizacion": "2026-11-26",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
     },
     "BOE-A-2015-11724": {
@@ -328,7 +328,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-20",
+      "ultima_actualizacion": "2026-11-25",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
     },
     "BOE-A-2015-3442": {
@@ -383,7 +383,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-07-23",
+      "ultima_actualizacion": "2026-11-27",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447"
     },
     "BOE-A-2022-10757": {
@@ -405,7 +405,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-10-29",
+      "ultima_actualizacion": "2026-11-30",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809"
     },
     "BOE-A-2023-12203": {
@@ -438,7 +438,7 @@
       "derogada": false,
       "anulada": false,
       "vigencia_agotada": false,
-      "ultima_actualizacion": "2026-11-23",
+      "ultima_actualizacion": "2026-11-30",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7500"
     }
   },
