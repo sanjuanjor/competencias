@@ -1393,6 +1393,6 @@ const ALCALDIAS = {
    "url": "https://www.wikidata.org/wiki/Property:P856"
   }
  },
- "fecha_descarga": "2026-11-16",
+ "fecha_descarga": "2026-12-01",
  "ultimo_cambio": "2026-10-01"
 };
